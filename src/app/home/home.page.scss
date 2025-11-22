@@ -1,0 +1,19 @@
+
+h1 {
+  color: #000000; 
+}
+
+h1 {
+  color: var(--ion-text-color); 
+  font-weight: bold;
+}
+
+.texto-secundario {
+  /* Usa uma cor média que funciona bem nos dois fundos */
+  color: var(--ion-color-medium);
+}
+
+/* Se quiser um fundo específico para o conteúdo que mude conforme o tema */
+ion-content {
+  --background: var(--ion-background-color);
+}

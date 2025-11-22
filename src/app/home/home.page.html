@@ -1,0 +1,17 @@
+<ion-header [translucent]="true" class="ion-no-border">
+  <ion-toolbar>
+    <ion-title>Minha Home</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  
+  <div class="ion-padding-horizontal ion-margin-top">
+    <ion-list inset="true"> <ion-item>
+        <ion-icon slot="start" name="moon-outline" color="primary"></ion-icon>
+        <ion-label>Modo Escuro</ion-label>
+        <ion-toggle slot="end" (ionChange)="alternarTema($event)"></ion-toggle>
+      </ion-item>
+    </ion-list>
+    <ion-button routerLink="./webcam">webcam</ion-button>
+  </div>
